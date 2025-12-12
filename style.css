@@ -1,0 +1,519 @@
+/* =global defaults= */
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0px;
+    padding: 10px;
+    background-color: #eaf7f7;
+    font-family: Arial, sans-serif;
+}
+
+label { font-weight: bold; }
+
+/* input + textarea fields */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #f3f2f2;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* focus state styling */
+input:focus,
+textarea:focus {
+    border-color: #0c3c78;
+    outline: none;
+}
+
+/* button styling */
+button {
+    background-color: #033e85;
+    color: rgb(249, 249, 249);
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    display: block;
+    margin: auto;
+}
+
+button:hover {
+    background-color: #269eca;
+}
+
+/* =header & navigation= */
+
+/* website background + shadow */
+#website {
+    background-color: whitesmoke;
+    padding: 0;
+    box-shadow: 0 0 10px #00000033;
+    margin-top: 0px;
+    max-width: fit-content;
+}
+
+/* navbar layout */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98%;
+  height: 80px;
+  background: white;
+  padding: 0 15px;  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 999;  
+}
+
+header {
+    padding-top: 80px;   /* same as navbar height */
+}
+
+/* logo size */
+.logo img {
+  height: 70px;     
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+/* logo + clinic name alignment *//* let logo take only what it needs */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;      /* prevents shrinking logo */
+}
+/* clinic name stays on same line */
+.logo h1{
+  font-size: 1.2rem;
+  font-weight: 700;
+  white-space: nowrap; /* FIX: prevents line break */
+  margin: 0;
+}
+/* main navigation menu */
+/* make the menu flex correctly */
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 0;
+  white-space: wrap;
+  overflow: visible;    /* stops text from forcing overflow */
+}
+/* menu links */
+.menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: black;
+  white-space:wrap;
+}
+
+.menu a:hover {
+    color: #77cbe8;
+}
+
+/* dropdown menu container */
+.dropdown { position: relative; }
+
+/* dropdown hidden by default */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background: rgb(235, 242, 247);
+    padding: 10px 0;
+    border-radius: 8px;
+    list-style: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 999;
+    pointer-events: none;
+    white-space: wrap;
+}
+
+/* show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+    pointer-events: auto;
+}
+
+/* =hero section= */
+.hero-wrapper {
+  position: relative;
+  height: 400px;
+}
+.hero {
+  position: absolute;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  background:black;
+  color:white;
+}
+.hero.active { display:flex; }
+.hero-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius: 50%;
+}
+
+/* fullscreen hero container */
+.hero-image {
+    width: 90%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+/* hero background image */
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =pricing section= */
+
+/* main pricing block spacing */
+.pricing-section {
+    padding: 60px 5%;
+}
+
+/* section heading */
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* 3-column pricing grid */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* individual pricing card */
+.price-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* pricing hover lift effect */
+.price-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+/* card top image */
+.price-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* card title */
+.price-card h3 {
+    margin: 15px 0 10px;
+    font-size: 1.5rem;
+    color: #0c781a;
+}
+
+/* card description */
+.price-card p {
+    padding: 0 15px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* price text */
+.price {
+    margin-top: 12px;
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #1a73e8;
+}
+
+/* small preview pricing row */
+.pricing-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pricing-preview .price-card {
+    padding: 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: black;
+}
+
+/* =doctor section= */
+/* testimonials section styling */
+.testimonials{
+    display: flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 0;
+
+}
+.testimonial-card{
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    width:300px;
+}
+/* testimonial hover lift effect */
+.testimonial-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+.testimonial-card img {
+    width:80px;
+    height:80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom:10px;
+}
+.testimonial-card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.1rem;
+    color: #0c3c78;
+}
+.testimonial-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+
+/* container for all doctors */
+.doctors-overview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content:space-between;
+}
+
+/* each doctor profile */
+.doctor-card {
+    width: 200px;
+    text-align: center;
+}
+
+/* doctor profile picture */
+.doctor-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* doctor name */
+.doctor-card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.1rem;
+    color: #0c3c78;
+}
+
+/* doctor specialization */
+.doctor-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+#see-more-doctors a {
+  text-decoration: none;
+  color: inherit; /* takes the button color */
+}
+
+#see-more-doctors {
+  text-decoration: none;
+  color: blanchedalmond;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background-color: #033e85;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#see-more-doctors:hover {
+  background-color: #e36e14;
+}
+
+
+/* =service section= */
+
+/* services container */
+#services-overview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* each service card */
+.service-card {
+    width: 250px;
+    text-align: center;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* service hover lift */
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+/* service image */
+.service-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* service title */
+.service-card h3 {
+    font-size: 1.3rem;
+    margin-top: 15px;
+    color: #0c3c78;
+}
+
+/* service description */
+.service-card p {
+    padding: 0 15px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* =contact section= */
+
+/* overall contact block */
+.contact-section {
+    padding: 60px 5%;
+}
+
+/* heading */
+.contact-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+/* introduction text */
+.contact-section p {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+/* contact details layout */
+.contact-info {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* individual field layout */
+.contact-info div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* contact icons */
+.contact-info img {
+    width: 24px;
+    height: 24px;
+}
+
+/* =footer= */
+
+/* footer base styling */
+footer {
+    background-color: #0c3c78;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+footer a { color: #77cbe8; }
+footer a:hover { text-decoration: underline; }
+
+/* =responsive adjustments= */
+
+/* tablet view */
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* mobile view */
+@media (max-width: 600px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-info {
+        font-size: 0.9rem;
+    }
+}
+@media (max-width: 992px) {
+  .navbar {
+    padding: 8px 10px;
+  }
+  .navbar ul {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-wrap: wrap; /* links will drop to next line instead of overflowing */
+    justify-content: right;
+  }
+}
+/* =end of style.css= */

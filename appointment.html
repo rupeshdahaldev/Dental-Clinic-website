@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="format-detection" content="telephone=yes"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Dr Aarya Karki</title>
+</head>
+<body>
+  <header>
+  <div id="website">
+
+    <div class="navbar">
+
+      <!-- Left Section: Logo + Title -->
+      <div class="header-left">
+        <div class="logo">
+          <a href="index.html">
+             <img src="Dr.Aarya Karki.png" alt="Company Logo">
+           </a>
+           <h1>Dr Aarya Karki</h1>
+        </div>
+        
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <ul class="menu">
+
+          <li><a href="index.html">HOME</a></li>
+          <!-- Dropdown Menu -->
+           <li class="dropdown">
+
+            <a href="blog.html">ABOUT US</a>
+
+            <ul class="dropdown-menu">
+             
+              <li><a href="blog.html#our-team">OUR TEAM</a></li>
+              <li><a href="blog.html#happy-patients">HAPPY PATIENTS</a></li>
+              <li><a href="blog.html#our-history">OUR HISTORY</a></li>
+              <li><a href="blog.html#awards">AWARDS/certifications</a></li>
+              <li><a href="blog.html#reviews">reviews</a></li>
+            </ul>
+           </li>
+
+          <!-- Dropdown Menu -->
+          <li class="dropdown">
+            <a href="prices.html">PRICES/SERVICES</a>
+
+            <ul class="dropdown-menu">
+              <li><a href="prices.html#cleaning">Scaling / Cleaning</a></li>
+              <li><a href="prices.html#filling">Dental Filling</a></li>
+              <li><a href="prices.html#rct">RCT</a></li>
+              <li><a href="prices.html#crown">Crown / Cap</a></li>
+              <li><a href="prices.html#missing-teeth">Missing Teeth</a></li>
+              <li><a href="prices.html#wisdom">Wisdom Teeth</a></li>
+              <li><a href="prices.html#braces">Braces / Alignment</a></li>
+              <li><a href="prices.html#implant">Dental Implant</a></li>
+              <li><a href="prices.html#whitening">Whitening / Bleaching</a></li>
+              <li><a href="prices.html#jewellery">Dental Jewellery</a></li>
+            </ul>
+          </li>
+
+          <li><a href="contact.html">CONTACT US</a></li>
+          <li><a href="appointment.html">APPOINTMENT</a></li>
+
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+</header>
+
+
+ <main>
+    <section>
+      <h2>Book an Appointment</h2>
+      <form action="submit_appointment.html" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="service">Service Type:</label>
+        <select id="service" name="service" required>
+          <option value="cleaning">Scaling / Cleaning</option>
+          <option value="filling">Dental Filling</option>
+          <option value="rct">RCT</option>
+          <option value="crown">Crown / Cap</option>
+          <option value="missing-teeth">Missing Teeth</option>
+          <option value="wisdom">Wisdom Teeth</option>
+          <option value="braces">Braces / Alignment</option>
+          <option value="implant">Dental Implant</option>
+          <option value="whitening">Whitening / Bleaching</option>
+          <option value="jewellery">Dental Jewellery</option>
+        </select>
+
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+        <button type="submit">Book Now</button>
+      </form>
+      <p>For instant booking, call or WhatsApp us at +977 9842395190</p>
+    </section>
+</main>
+
+
+<!-- FINAL SECTION: FOOTER -->
+<footer>
+    <div class="footer-content">
+      <!-- clinic address -->
+       <p>Clinic Address: Imadol, Lalitpur, Nepal</p>
+      <!-- opening hours -->    
+      <p>Opening Hours: Mon-Fri: 9am - 6pm, Sat: 10am - 4pm, Sun: Closed</p>
+      <!-- emergency contact -->
+      <p>Emergency Contact: +977 9842395190</p>
+      <!-- social media icons -->
+      <div class="social-icons">
+        <a href="https://www.facebook.com/aarya.karki.710" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/aarya.karki/" target="_blank">Instagram</a>
+      </div>
+      <!-- copyright -->
+      <p>&copy; 2024 Dr Aarya Karki. All rights reserved.</p>
+      <!-- designer credit -->
+      <p>Contact:+977 9812347792 </p>
+      <p>Designed by Rupesh Dahal</p>
+    </div>
+  </footer>
+  <sript src="script.js"></sript>
+</body>
+</html>
